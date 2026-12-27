@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../ChandDesktop/ChandDesktop.csproj" ReferenceOutputAssembly="false" />
+    <EmbeddedResource Include="../ChandDesktop/bin/$(Configuration)/$(TargetFramework)/ChandDesktop.exe" LogicalName="ChandApp" />
+  </ItemGroup>
+</Project>

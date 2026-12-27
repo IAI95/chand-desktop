@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="TimelineTests.cs" />
+    <Compile Include="../src/ChandDesktop/ChandDesk/ChartTimeline.cs" Link="ChartTimeline.cs" />
+    <Compile Include="../src/ChandDesktop/ChandDesk/PointValue.cs" Link="PointValue.cs" />
+  </ItemGroup>
+</Project>

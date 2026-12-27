@@ -5,6 +5,7 @@ using System.Reflection;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Automation;
 using System.Windows.Media;
 using System.Windows.Threading;
 using ChandDesk;
@@ -39,7 +40,7 @@ class SmokeHistory {
    Data.Folder=args[0];
    var app=new Application{ShutdownMode=ShutdownMode.OnExplicitShutdown};
    var win=new TestWindow{ShowInTaskbar=false,Left=-12000,Top=-12000};
-   Exception failure=null;int phase=0,ticks=0;
+   Window detail=null;Exception failure=null;int phase=0,ticks=0;
    var timer=new DispatcherTimer{Interval=TimeSpan.FromMilliseconds(100)};
    timer.Tick+=(s,e)=>{
     try{
@@ -47,7 +48,7 @@ class SmokeHistory {
      var a=(Asset)Get(win,"selected");
      if(phase==0){
       Check(win.Requests.ContainsKey("3M"),"first request started");
-      Check(Descendants(win).OfType<ChartLoadingIndicator>().Any(),"loading indicator visible");
+      Check(Descendants(detail).OfType<ChartLoadingIndicator>().Any(),"loading indicator visible");
       Load(win,"1Y");phase++;return;
      }
      if(phase==1){
@@ -73,9 +74,9 @@ class SmokeHistory {
    };
    EventHandler start=null;start=(s,e)=>{
     win.ContentRendered-=start;
-    var actions=Descendants(win).OfType<WrapPanel>().First();
-    var labels=actions.Children.OfType<Button>().Select(b=>Convert.ToString(b.Content)).ToArray();
-    Check(labels.Length==5&&labels[0]=="خروج"&&labels[1].Contains("تنظیمات")&&labels[2].Contains("ویجت ترکیبی")&&labels[3].Contains("ساخت ویجت")&&labels[4].Contains("به‌روزرسانی"),"header order");
+    var labels=Descendants(win).OfType<Button>().Select(b=>AutomationProperties.GetName(b)).Take(5).ToArray();
+    Check(labels.SequenceEqual(new[]{"خروج","تنظیمات","ساخت ویجت ترکیبی","ساخت ویجت","به‌روزرسانی"}),"header order");
+    detail=win.PreviewDetail("USD-IRT");
     Set(win,"preview",false);Load(win,"3M");timer.Start();
    };
    win.ContentRendered+=start;app.Run(win);

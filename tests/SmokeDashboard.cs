@@ -47,7 +47,9 @@ class SmokeDashboard {
     }catch(Exception ex){failure=ex;}
     app.Shutdown();
    };
-   main.ContentRendered+=(s,e)=>{Call(main,"SelectAsset",next);timer.Start();};
+   EventHandler ready=null;
+   ready=(s,e)=>{main.ContentRendered-=ready;Call(main,"SelectAsset",next);timer.Start();};
+   main.ContentRendered+=ready;
    app.Run(main);if(failure!=null)throw failure;
    Console.WriteLine("Verified resize edges, card drop preview and asset fade switching.");return 0;
   }catch(Exception ex){Console.Error.WriteLine(ex);return 1;}

@@ -1,0 +1,13 @@
+using System;
+
+namespace ChandDesk;
+
+[Flags]
+public enum WidgetEdge
+{
+	None = 0,
+	Left = 1,
+	Right = 2,
+	Top = 4,
+	Bottom = 8
+}

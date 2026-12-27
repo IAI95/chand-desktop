@@ -1,93 +1,270 @@
-# Chand Desktop
+<div dir="rtl">
 
-**A customizable Windows 11 currency dashboard for prices in Toman.**
+<h1 align="center">چند دسکتاپ</h1>
+<p align="center">نرخ ارز، طلا و رمزارز به تومان، روی میز کار ویندوز</p>
 
-![Windows](https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0-35C978)
-![License](https://img.shields.io/badge/license-MIT-blue)
+<p align="center">
+  <strong><a href="https://raw.githubusercontent.com/IAI95/chand-desktop/v1.2.0/downloads/ChandDesktop-Setup-1.2.exe">دانلود مستقیم نسخهٔ ۱٫۲ برای ویندوز</a></strong>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/IAI95/chand-desktop/releases/tag/v1.2.0">تغییرات این نسخه</a>
+  &nbsp; · &nbsp;
+  <a href="https://raw.githubusercontent.com/IAI95/chand-desktop/v1.2.0/downloads/ChandDesktop-Screenshots-fa-1.2.zip">دانلود ۳۰ تصویر فارسی</a>
+</p>
 
-Chand Desktop brings currency quotes, historical charts and movable desktop widgets together in a native WPF application. The interface supports English and Persian, including Solar Hijri dates.
+<p align="center"><img src="docs/screenshots/01-dashboard.png" alt="صفحهٔ اصلی چند دسکتاپ با کارت‌های قیمت، نوار ابزار سمت چپ و تاریخ شمسی" width="1046"></p>
 
-> Screenshots use sample data. Market quotes depend on external providers and internet access.
+برای دیدن تاریخچهٔ قیمت روی کارت یک دارایی کلیک کنید. اگر می‌خواهید نرخ آن را هنگام کار با برنامه‌های دیگر ببینید، روی کارت راست‌کلیک کنید و **ساخت ویجت** یا **نمایش کنار ساعت** را بزنید.
 
-![Dashboard with currency charts and watchlist](docs/screenshots/01-dashboard.jpg)
+**برای به‌روزرسانی از نسخهٔ قبلی** ابتدا از منوی برنامه یا نماد کنار ساعت، **خروج** را بزنید. سپس [نصب‌کننده](https://raw.githubusercontent.com/IAI95/chand-desktop/v1.2.0/downloads/ChandDesktop-Setup-1.2.exe) را اجرا کنید. نیازی به حذف نسخهٔ قبلی نیست.
 
-## Features
+تصاویر این راهنما از اجرای رابط فارسی برنامه با داده‌های نمونه در محیط واین و با قلم وزیرمتن گرفته شده‌اند. قیمت‌ها و هشدارهای داخل تصاویر نمونه‌اند. ظاهر قلم و میزان محوشدگی پس‌زمینه در ویندوز ممکن است متفاوت باشد.
 
-- **Toman pricing** — Track US dollars, euros, other currencies, cryptocurrencies and gold. Global quotes are converted using a Toman reference rate.
-- **Watchlist** — Search, select and reorder square asset cards. A translucent preview shows the drop location while dragging.
-- **Historical charts** — Switch time ranges, inspect points with the pointer and view the corresponding price and date. Charts have a static neon style.
-- **Desktop widgets** — Create individual or combined square widgets. Drag to move, resize from the edges, adjust opacity and snap neighboring widgets into alignment.
-- **Notification area** — Show a currency symbol beside the Windows clock, with colors based on the configured trend direction. Windows controls whether icons appear in the overflow area.
-- **Price alerts** — Receive Windows notifications for sudden changes. The default is 2% over 5 minutes, with configurable thresholds and a recent-alerts view.
-- **Appearance** — Follow the Windows theme or select light or dark mode. Switch between Persian and English, with localized digits and dates.
-- **Startup** — Optionally start when you sign in to Windows. Quotes refresh on launch and at the configured interval.
+## صفحهٔ اصلی
 
-## Screenshots
+روی هر کارت، نام و نماد دارایی، قیمت به تومان و مقدار تغییر قیمت را می‌بینید. جهت پیکان نشان می‌دهد قیمت بالا رفته یا پایین آمده است. تاریخ شمسی و ساعت در بالای سمت راست دیده می‌شوند.
 
-| Settings and alerts | Trend colors |
+پنج دکمهٔ بالای سمت چپ به‌ترتیب از چپ به راست قرار گرفته‌اند.
+
+| دکمه | کاربرد |
 | --- | --- |
-| ![Settings and alert thresholds](docs/screenshots/02-settings.jpg) | ![Trend color settings](docs/screenshots/03-trend-colors.jpg) |
+| **خروج** | برنامه، ویجت‌ها و نمادهای کنار ساعت را می‌بندد. |
+| **تنظیمات** | فهرست دارایی‌ها، زبان، پوسته، فاصلهٔ دریافت نرخ و هشدارها را تغییر می‌دهد. |
+| **ساخت ویجت ترکیبی** | چند نرخ را به انتخاب شما در یک پنجرهٔ شناور کنار هم نشان می‌دهد. |
+| **ساخت ویجت** | یک ویجت برای دارایی انتخاب‌شده می‌سازد. |
+| **به‌روزرسانی** | دوباره نرخ‌ها را از منابع قیمت دریافت می‌کند. برای دیدن وضعیت دریافت، نشانگر را روی دکمه نگه دارید. |
 
-| Combined widget editor | Asset ordering |
-| --- | --- |
-| ![Combined widget editor](docs/screenshots/04-combined-editor.jpg) | ![Reorder assets](docs/screenshots/06-reorder-assets.jpg) |
+دکمه‌های سمت راست برای کوچک کردن، بزرگ کردن، بازگرداندن اندازه و بستن پنجره‌اند. با زدن **×** فقط پنجرهٔ اصلی پنهان می‌شود و ویجت‌ها فعال می‌مانند. برای بازگرداندن پنجره، از منوی کنار ساعت **نمایش برنامه** را انتخاب کنید.
 
-| Single widget | Combined widget |
-| --- | --- |
-| ![Single floating widget](docs/screenshots/07-floating-widget.png) | ![Combined floating widget](docs/screenshots/08-combined-widget.png) |
+در پایین صفحه، **+** بخش مدیریت دارایی‌ها را باز می‌کند، **↻** قیمت‌ها را تازه می‌کند و **سه‌نقطه** منوی امکانات بیشتر را نشان می‌دهد.
 
-<details>
-<summary>Watchlist selection</summary>
+<table dir="rtl">
+<tr><th width="50%">منوی سه‌نقطه</th><th width="50%">راست‌کلیک روی کارت ارز</th></tr>
+<tr>
+<td align="center"><img src="docs/screenshots/02-more.png" width="215" alt="گزینه‌های منوی سه‌نقطه از تنظیمات تا خروج"></td>
+<td align="center"><img src="docs/screenshots/03-asset.png" width="194" alt="منوی دلار آمریکا برای ساخت ویجت، نمایش کنار ساعت، رنگ روند و جابه‌جایی"></td>
+</tr>
+<tr>
+<td>از اینجا می‌توانید جست‌وجو را باز کنید، بین کارت و فهرست جابه‌جا شوید، ارزها را مرتب کنید یا هشدارهای اخیر را ببینید.</td>
+<td>برای هر ارز می‌توانید ویجت بسازید، نماد آن را کنار ساعت بگذارید، رنگ روند را عوض کنید یا کارت را یک جایگاه بالا و پایین ببرید.</td>
+</tr>
+</table>
 
-![Watchlist settings](docs/screenshots/05-watchlist-settings.jpg)
+<details dir="rtl">
+<summary><strong>جست‌وجو، نمایش فهرست و مرتب‌سازی کارت‌ها</strong></summary>
+
+از منوی سه‌نقطه، **جست‌وجوی نام یا نماد** را بزنید. برای نمونه، با نوشتن «دلار» می‌توانید دلار آمریکا، کانادا و استرالیا را در فهرست خود پیدا کنید. کادر را خالی کنید تا همهٔ موارد برگردند. با انتخاب دوبارهٔ **نمایش فهرست** به حالت کارتی برمی‌گردید.
+
+<p align="center"><img src="docs/screenshots/04-search.png" width="940" alt="نمای فهرست پس از جست‌وجوی واژهٔ دلار"></p>
+
+برای جابه‌جایی سریع، کارت را بکشید و در جای دلخواه رها کنید. برای تغییر چند مورد با هم، **مرتب‌سازی ارزها** را باز کنید. دارایی را در ستون انتخاب‌شده‌ها مشخص کنید، با دکمه‌های **بالا** و **پایین** جایش را عوض کنید و **ذخیره** را بزنید.
+
+<p align="center"><img src="docs/screenshots/10-order.png" width="672" alt="پنجرهٔ مرتب‌سازی ارزها و دکمه‌های بالا و پایین"></p>
 </details>
 
-## Build and install
+## نمودار قیمت
 
-Requirements are Windows 11, PowerShell and the 64-bit .NET Framework C# compiler included with .NET Framework 4.x.
+با کلیک روی کارت ارز، قیمت، میزان تغییر و کمترین و بیشترین قیمت بازه را می‌بینید. از نوار پایین یکی از بازه‌های **روز، هفته، ماه، سال، ۵ سال یا همه** را انتخاب کنید.
 
-From the repository directory:
+<table dir="rtl">
+<tr><th>نمودار روزانه</th><th>خواندن قیمت در یک زمان مشخص</th></tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/05-chart.png" alt="نمودار روزانهٔ دلار با کمترین و بیشترین قیمت و دکمهٔ بستن جدا از عنوان"></td>
+<td width="50%"><img src="docs/screenshots/06-chart-price.png" alt="خط عمودی و نقطهٔ انتخاب در نمودار ماهانه همراه با قیمت و تاریخ شمسی"></td>
+</tr>
+</table>
+
+نشانگر را در فضای خالی بالا یا پایین منحنی به چپ و راست ببرید. خط عمودی به نزدیک‌ترین زمان ثبت‌شده می‌رود و قیمت و تاریخ همان نقطه بالای نمودار ظاهر می‌شود. در حاشیه‌های چپ و راست، اولین و آخرین داده را می‌بینید. با خروج از محدودهٔ نمودار، خلاصهٔ بازه برمی‌گردد.
+
+برای بررسی منبع داده، نشانگر را روی نماد ارز نگه دارید. برای بستن نمودار، **×** کنار عنوان یا کلید **Esc** را بزنید.
+
+## ویجت‌های روی دسکتاپ
+
+<table dir="rtl">
+<tr><th width="50%">ویجت تکی</th><th width="50%">ویجت ترکیبی</th></tr>
+<tr>
+<td align="center"><img src="docs/screenshots/12-widget.png" width="280" alt="ویجت تکی دلار با قیمت، درصد تغییر و نمودار کوچک"></td>
+<td align="center"><img src="docs/screenshots/15-combined.png" width="310" alt="ویجت ترکیبی دلار، یورو و پوند با قیمت هر سه ارز"></td>
+</tr>
+<tr>
+<td>روی کارت راست‌کلیک کنید و ساخت ویجت را بزنید تا قیمت و روند همان دارایی را ببینید.</td>
+<td>ساخت ویجت ترکیبی را بزنید، دست‌کم دو دارایی را انتخاب کنید و ترتیب نمایش را مشخص کنید.</td>
+</tr>
+</table>
+
+برای جابه‌جایی، ویجت را با ماوس بکشید. برای تغییر اندازه، لبه یا گوشهٔ آن را بکشید. وقتی دو ویجت نزدیک هم باشند، می‌توانید لبه‌هایشان را هم‌راستا کنید. با یک کلیک روی دارایی، نمودارش باز می‌شود.
+
+<details dir="rtl">
+<summary><strong>منوهای راست‌کلیک و تنظیم شفافیت و اندازه</strong></summary>
+
+<table dir="rtl">
+<tr><th>منوی ویجت تکی</th><th>منوی ویجت ترکیبی</th><th>تنظیمات نمایش</th></tr>
+<tr>
+<td align="center"><img src="docs/screenshots/13-widget-menu.png" width="170" alt="منوی راست‌کلیک ویجت تکی"></td>
+<td align="center"><img src="docs/screenshots/16-combined-menu.png" width="176" alt="منوی ویجت ترکیبی با فرمان انتخاب و ترتیب دارایی‌ها"></td>
+<td align="center"><img src="docs/screenshots/14-widget-settings.png" width="334" alt="دو لغزندهٔ شفافیت و اندازه و گزینهٔ همیشه بالای پنجره‌ها"></td>
+</tr>
+</table>
+
+روی ویجت راست‌کلیک کنید و **تنظیم شفافیت و اندازه** را بزنید. شفافیت از ۳۰ تا ۱۰۰ درصد و اندازه از ۹۰ تا ۵۰۰ پیکسل تنظیم می‌شود. برای دیده شدن ویجت هنگام کار، **همیشه بالای پنجره‌ها** را فعال کنید.
+
+**بستن این ویجت** فقط همان ویجت را می‌بندد. **خروج از چند** کل برنامه را می‌بندد.
+
+</details>
+
+<details dir="rtl">
+<summary><strong>ساخت ترکیب جدید و ویرایش دارایی‌های آن</strong></summary>
+
+در ستون فهرست، کنار ارزهای دلخواه علامت بزنید. در ستون انتخاب‌شده‌ها، هر مورد را با **بالا** و **پایین** جابه‌جا کنید و **ذخیره** را بزنید. بعداً برای افزودن یا حذف یک ارز، روی ویجت راست‌کلیک کنید و **انتخاب و ترتیب دارایی‌ها** را بزنید.
+
+<table dir="rtl">
+<tr><th>ساخت ویجت ترکیبی</th><th>ویرایش ترکیب فعلی</th></tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/11-combine.png" alt="انتخاب سه ارز هنگام ساخت ویجت ترکیبی"></td>
+<td width="50%"><img src="docs/screenshots/17-edit.png" alt="پنجرهٔ انتخاب و تغییر ترتیب دارایی‌های ویجت موجود"></td>
+</tr>
+</table>
+</details>
+
+## تنظیمات و فهرست دارایی‌ها
+
+<table dir="rtl">
+<tr><th>تنظیمات عمومی</th><th>انتخاب دارایی‌های صفحهٔ اصلی</th></tr>
+<tr>
+<td width="50%" align="center"><img src="docs/screenshots/07-settings.png" width="460" alt="تنظیم پوسته، زبان، شروع خودکار، فاصلهٔ دریافت نرخ، هشدار و نرخ دستی تتر"></td>
+<td width="50%" align="center"><img src="docs/screenshots/08-watchlist.png" width="460" alt="جست‌وجوی دلار در تنظیمات و انتخاب دلار کانادا و آمریکا برای نمایش"></td>
+</tr>
+</table>
+
+- در **دارایی‌های فهرست** نام یا نماد را جست‌وجو کنید. کنار موارد دلخواه علامت بزنید و در پایین پنجره **ذخیره** را انتخاب کنید. برداشتن علامت، کارت را از صفحهٔ اصلی حذف می‌کند.
+- با **اجرای خودکار هنگام ورود به ویندوز** برنامه پس از ورود به حساب شما شروع می‌شود.
+- مقدار **نرخ دستی تتر به تومان** را برای دریافت خودکار روی صفر بگذارید. اگر نرخی را دستی وارد کنید، برنامه در محاسبات وابسته به تتر از آن استفاده می‌کند.
+
+<details dir="rtl">
+<summary><strong>پوستهٔ روشن، تاریک و هماهنگ با ویندوز، زبان و زمان‌بندی</strong></summary>
+
+می‌توانید پوسته را با ویندوز هماهنگ کنید یا روشن و تاریک را جداگانه انتخاب کنید. در نسخه‌های سازگار ویندوز، با روشن بودن جلوه‌های شفافیت، پس‌زمینهٔ پنجره کمی شفاف و محو می‌شود. در حالت فارسی، تاریخ‌ها شمسی و رقم‌ها فارسی هستند.
+
+<p align="center"><img src="docs/screenshots/19-light.png" width="940" alt="صفحهٔ اصلی با همان هشت دارایی و پوستهٔ روشن"></p>
+
+<table dir="rtl">
+<tr><th>پوسته</th><th>زبان</th></tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/24-theme.png" alt="انتخاب پوستهٔ هماهنگ با ویندوز، تاریک یا روشن"></td>
+<td width="50%"><img src="docs/screenshots/25-language.png" alt="فهرست زبان‌ها با انتخاب فارسی"></td>
+</tr>
+<tr><th>فاصلهٔ دریافت نرخ به ثانیه</th><th>بازهٔ بررسی هشدار به دقیقه</th></tr>
+<tr>
+<td><img src="docs/screenshots/26-refresh.png" alt="دریافت نرخ هر ۳۰، ۶۰، ۱۲۰، ۳۰۰ یا ۶۰۰ ثانیه"></td>
+<td><img src="docs/screenshots/27-interval.png" alt="بازه‌های ۱، ۵، ۱۰، ۱۵، ۳۰ و ۶۰ دقیقه‌ای برای بررسی تغییر قیمت"></td>
+</tr>
+</table>
+
+**فاصلهٔ به‌روزرسانی** مشخص می‌کند برنامه هر چند ثانیه نرخ را دریافت کند. **بازهٔ بررسی تغییر** مشخص می‌کند قیمت فعلی با چه بازه‌ای از قیمت‌های قبلی مقایسه شود. برنامه برای بررسی هشدارها در صورت نیاز فاصلهٔ دریافت را کوتاه می‌کند.
+
+</details>
+
+<details dir="rtl">
+<summary><strong>رنگ افزایش و کاهش قیمت برای همهٔ ارزها یا یک ارز</strong></summary>
+
+برای تغییر رنگ همهٔ دارایی‌ها، در تنظیمات **رنگ پیش‌فرض روند** را بزنید. برای انتخاب رنگ جداگانه، روی کارت یک ارز راست‌کلیک کنید و **تنظیم رنگ روند** را بزنید. با **بازگشت به پیش‌فرض** آن ارز دوباره از رنگ‌های عمومی پیروی می‌کند.
+
+<table dir="rtl">
+<tr><th>رنگ‌های عمومی</th><th>رنگ اختصاصی دلار آمریکا</th></tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/29-default-trend.png" alt="رنگ پیش‌فرض هنگام افزایش و کاهش قیمت همهٔ ارزها"></td>
+<td width="50%"><img src="docs/screenshots/09-trend.png" alt="تنظیم رنگ دلار آمریکا با امکان بازگشت به پیش‌فرض"></td>
+</tr>
+</table>
+<p align="center"><img src="docs/screenshots/28-trend.png" width="314" alt="گزینه‌های سبز و قرمز برای نمایش جهت تغییر"></p>
+</details>
+
+## هشدار تغییر قیمت
+
+به‌طور پیش‌فرض، اگر قیمت یک دارایی در **۵ دقیقه** دست‌کم **۲ درصد** بالا یا پایین برود، برنامه هشدار می‌دهد. برای تغییر این دو عدد یا خاموش کردن هشدارها، وارد **تنظیمات** شوید. در **هشدارهای اخیر** می‌توانید قیمت قبلی، قیمت جدید، درصد تغییر و زمان هشدار را ببینید.
+
+<p align="center"><img src="docs/screenshots/18-alerts.png" width="472" alt="دو هشدار نمونه برای کاهش قیمت دلار و افزایش قیمت یورو"></p>
+
+بررسی تغییر به دست‌کم دو نرخ از یک منبع در بازهٔ انتخابی نیاز دارد. با تغییر منبع، مقایسه از نو شروع می‌شود. برای دیدن اعلان‌ها، نمایش اعلان برنامه را در ویندوز فعال کنید. در هر بار اجرای برنامه، تا ۱۰۰ هشدار اخیر در دسترس است.
+
+## منوهای کنار ساعت ویندوز
+
+<table dir="rtl">
+<tr><th width="50%">نماد برنامه</th><th width="50%">نماد هر ارز</th></tr>
+<tr>
+<td align="center"><img src="docs/screenshots/20-tray-menu.png" width="157" alt="نمایش برنامه، هشدارهای اخیر و خروج از منوی کنار ساعت"></td>
+<td align="center"><img src="docs/screenshots/21-quote-menu.png" width="177" alt="منوی ارز کنار ساعت با گزینهٔ حذف از کنار ساعت"></td>
+</tr>
+<tr>
+<td>با راست‌کلیک روی نماد چند می‌توانید پنجرهٔ اصلی را برگردانید، هشدارها را ببینید یا برنامه را کامل ببندید.</td>
+<td>برای هر ارز می‌توانید ویجت بسازید، رنگ روند را تغییر دهید یا فقط نماد همان ارز را از کنار ساعت بردارید.</td>
+</tr>
+</table>
+
+برای افزودن نماد، روی کارت ارز راست‌کلیک کنید و **نمایش کنار ساعت** را بزنید. اگر نماد پیدا نیست، بخش نمادهای پنهان ویندوز را کنار ساعت باز کنید.
+
+## نصب و حذف در ویندوز
+
+۱. [نصب‌کنندهٔ نسخهٔ ۱٫۲](https://raw.githubusercontent.com/IAI95/chand-desktop/v1.2.0/downloads/ChandDesktop-Setup-1.2.exe) را دانلود کنید. برنامه برای ویندوز ۱۱ با ‎.NET Framework 4.8 ساخته شده است. نصب‌کننده امضای دیجیتال ندارد.
+
+۲. اگر نسخهٔ قبلی در حال اجراست، از **خروج** استفاده کنید. سپس فایل نصب را باز کنید و زبان، اجرای خودکار، میان‌بر دسکتاپ و اجرای پس از نصب را انتخاب کنید.
+
+۳. **نصب برنامه** را بزنید. نصب برای حساب کاربری فعلی انجام می‌شود. برای حذف، از بخش برنامه‌های نصب‌شدهٔ ویندوز اقدام کنید. تنظیمات شخصی پس از حذف هم باقی می‌مانند.
+
+<details dir="rtl">
+<summary><strong>تصاویر نصب، انتخاب زبان و حذف برنامه</strong></summary>
+
+<table dir="rtl">
+<tr><th>گزینه‌های نصب</th><th>انتخاب زبان نصب</th></tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/22-install.png" alt="نصب برای کاربر فعلی و انتخاب اجرای خودکار و میان‌بر"></td>
+<td width="50%"><img src="docs/screenshots/30-install-language.png" alt="فهرست زبان‌ها در نصب‌کننده با زبان فارسی انتخاب‌شده"></td>
+</tr>
+</table>
+<p align="center"><img src="docs/screenshots/23-uninstall.png" width="560" alt="پنجرهٔ حذف برنامه با توضیح حفظ تنظیمات شخصی"></p>
+</details>
+
+## دربارهٔ نرخ‌ها
+
+برنامه برای دریافت قیمت و تاریخچه از منابعی مانند نرخ‌آرا، نوبیتکس، فرانکفورتر و کوین‌گکو استفاده می‌کند. بعضی قیمت‌ها از تبدیل یک نرخ مرجع به تومان به دست می‌آیند. تازگی داده‌ها و پوشش بازه‌های تاریخی به منبع و دسترسی اینترنت بستگی دارد. دریافت دوبارهٔ نرخ لزوماً به معنی تغییر قیمت در منبع نیست.
+
+چند دسکتاپ پروژه‌ای مستقل است و به وب‌سایت چند یا ارائه‌دهندگان نرخ وابستگی ندارد. اطلاعات برنامه صرفاً برای اطلاع‌رسانی است.
+
+<details dir="rtl">
+<summary><strong>ساخت برنامه و اجرای آزمون‌ها از کد منبع</strong></summary>
+
+برای ساخت در ویندوز، بستهٔ توسعهٔ دات‌نت ۸ را نصب کنید و در پوشهٔ اصلی پروژه، پاورشل را باز کنید.
+
+<div dir="ltr">
 
 ```powershell
 .\Build.ps1
 ```
 
-The build produces `artifacts\ChandDesktop.exe` and `artifacts\ChandDesktop-Setup.exe`. Run the setup program to install for the current Windows user. The installer can create a desktop shortcut and enable startup at sign-in. Close a running copy of Chand Desktop before installing over it.
+</div>
 
-The installer is not code-signed. You can build from source if you prefer to inspect the code before running it.
+برنامه و نصب‌کننده در پوشهٔ <code>artifacts</code> قرار می‌گیرند. برای اجرای آزمون‌های محلی از دستور نخست استفاده کنید. دستور دوم دسترسی به منابع آنلاین نرخ را هم بررسی می‌کند.
 
-## Tests
+<div dir="ltr">
 
 ```powershell
 .\Test.ps1
 .\Test.ps1 -Network
 ```
 
-The first command runs local smoke tests for alerts, widget sizing, dashboard interactions and history loading. The optional network test queries the configured rate providers and reports available quotes.
+</div>
 
-## Data and limitations
+برای ساخت فایل‌های ویندوز و اجرای آزمون‌های محاسبهٔ موقعیت روی نمودار با ابزار خط فرمان دات‌نت، این دو دستور را اجرا کنید.
 
-Rates and history come from external services including NerkhAra, Nobitex, Frankfurter, CoinGecko and fallback reference-rate providers. Availability, update frequency and coverage vary. Some values are estimates converted from another quote; the source is shown in the market view. A price alert needs at least two observations within its time window. A change of source resets the comparison baseline. Windows notification settings can suppress alerts.
+<div dir="ltr">
 
-This project is an independent desktop application inspired by currency widgets. It is not affiliated with chand.app or the data providers. It is for information only.
-
-## Project layout
-
-```text
-src/                WPF application, widgets, data providers and installer
-tests/              Smoke tests and optional live-rate check
-docs/screenshots/   Sample screenshots
-Build.ps1           Build the application and installer
-Test.ps1            Run smoke tests
+```sh
+dotnet build src/ChandDesktop-Setup -c Release
+dotnet run --project tests/TimelineTests.csproj
 ```
 
-## فارسی
+</div>
+</details>
 
-چند دسکتاپ یک برنامهٔ بومی ویندوز ۱۱ برای نمایش نرخ ارز، رمزارز و طلا به تومان است. ویجت‌های تکی و ترکیبی، نمودار تاریخچه، مرتب‌سازی کارت‌ها، آیکون کنار ساعت و هشدار تغییر ناگهانی قیمت دارد. زبان فارسی و انگلیسی، تاریخ شمسی و میلادی و پوستهٔ روشن و تاریک قابل انتخاب هستند.
+[مجوز استفاده و انتشار پروژه](LICENSE)
 
-برای ساخت، در پوشهٔ پروژه `.\Build.ps1` را اجرا کنید. نصب‌کننده در پوشهٔ `artifacts` ساخته می‌شود. هشدار پیش‌فرض تغییر ۲ درصدی در ۵ دقیقه است و از تنظیمات تغییر می‌کند. نرخ‌ها به دسترسی و تازگی منابع بیرونی وابسته‌اند.
-
-## License
-
-Released under the [MIT License](LICENSE).
+</div>

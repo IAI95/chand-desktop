@@ -5,3 +5,8 @@ artifacts/
 *.pdb
 *.exe
 *.log
+
+**/bin/
+**/obj/
+
+!/downloads/ChandDesktop-Setup-1.2.exe
